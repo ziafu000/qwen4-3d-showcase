@@ -96,7 +96,7 @@ export default function Hero() {
             <span key={line} className="block overflow-hidden">
               <span
                 data-hero-word
-                className={`block text-[13vw] tracking-tight opacity-0 md:text-[9vw] ${
+                className={`block text-[clamp(2.25rem,7.2vw,6.75rem)] tracking-tight opacity-0 ${
                   li === 1 ? "text-outline" : ""
                 }`}
               >
