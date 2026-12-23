@@ -3,6 +3,7 @@ import gsap from "gsap";
 
 const LINKS = [
   { href: "#lab", label: "Model Lab" },
+  { href: "#reel", label: "Motion Reel" },
   { href: "#capabilities", label: "Capabilities" },
   { href: "#process", label: "Process" },
 ];
