@@ -63,7 +63,7 @@ export default function Process() {
   return (
     <section id="process" ref={root} className="relative border-t hairline py-24">
       <div className="mx-auto max-w-7xl px-6">
-        <p className="font-mono text-xs tracking-[0.4em] text-cyan">04 — PROCESS</p>
+        <p className="font-mono text-xs tracking-[0.4em] text-cyan">05 — PROCESS</p>
         <h2 className="mt-3 font-display text-4xl font-bold md:text-6xl">
           From void to <span className="text-gold">orbit.</span>
         </h2>

@@ -87,7 +87,7 @@ export default function Capabilities() {
     <section id="capabilities" ref={root} className="relative border-t hairline py-24">
       <div className="mx-auto max-w-7xl px-6">
         <div data-cap-head>
-          <p className="font-mono text-xs tracking-[0.4em] text-gold">03 — CAPABILITIES</p>
+          <p className="font-mono text-xs tracking-[0.4em] text-gold">04 — CAPABILITIES</p>
           <h2 className="mt-3 max-w-2xl font-display text-4xl font-bold md:text-6xl">
             The engineering <span className="text-cyan">behind the spectacle.</span>
           </h2>

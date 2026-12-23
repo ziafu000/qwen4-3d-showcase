@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KINETIC // ZERO — Motion Film Studio</title>
+</head>
+<body>
+  <div id="app">
+    <!-- ===== Studio chrome ===== -->
+    <header id="chrome-top">
+      <div class="brand">
+        <span class="brand-mark">K//Z</span>
+        <span class="brand-name">KINETIC&nbsp;//&nbsp;ZERO — MOTION FILM STUDIO</span>
+      </div>
+      <div class="meta">24.00s &nbsp;·&nbsp; 1920×1080 &nbsp;·&nbsp; 30fps &nbsp;·&nbsp; LOCAL BUILD</div>
+    </header>
+
+    <main id="stage-wrap">
+      <div id="stage-viewport">
+        <div id="stage"><!-- scenes mount here --></div>
+      </div>
+
+      <footer id="transport">
+        <button id="btn-play" class="tbtn" title="Play/Pause (Space)">▶</button>
+        <button id="btn-restart" class="tbtn" title="Restart">⟲</button>
+        <div id="scrub-zone">
+          <input id="scrubber" type="range" min="0" max="720" step="1" value="0" />
+          <div id="scene-marks"></div>
+        </div>
+        <div class="readout">
+          <span id="tc" class="tc">00:00.00</span>
+          <span id="frame" class="frame">F 0000 / 720</span>
+        </div>
+        <div class="scene-jumps" id="scene-jumps"></div>
+        <label class="audio-toggle" title="Sync soundtrack during preview">
+          <input id="audio-on" type="checkbox" checked />
+          <span>AUDIO</span>
+        </label>
+      </footer>
+    </main>
+  </div>
+
+  <audio id="soundtrack" src="/soundtrack.wav" preload="auto"></audio>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
